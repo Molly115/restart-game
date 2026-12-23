@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RE:START</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<main>
+<section id="start" class="screen active">
+  <h1 class="logo">RE<i>:</i>START</h1>
+  <p>Restore the city, one puzzle at a time.</p>
+  <canvas id="startArt" class="art" width="640" height="280"></canvas>
+  <button id="playBtn" class="btn big">▶ Play</button>
+  <div class="row"><button id="howBtn" class="btn alt">How to Play</button><button class="btn alt soundBtn"></button></div>
+</section>
+<section id="map" class="screen">
+  <header><b class="logo small">RE<i>:</i>START</b><button class="btn alt soundBtn"></button></header>
+  <h2>City map</h2><p id="progress"></p><div id="districts"></div>
+</section>
+<section id="game" class="screen">
+  <header><b class="logo small">RE<i>:</i>START</b><b id="districtName"></b><button id="pauseBtn" class="btn alt" aria-label="Pause">⏸</button></header>
+  <canvas id="skyline" class="art" width="640" height="190"></canvas>
+  <p id="mission"></p>
+  <div class="meter"><span id="fill"></span><b id="energyText"></b></div>
+  <div class="boardWrap"><canvas id="board" width="480" height="480"></canvas><div id="floats"></div></div>
+  <p id="feedback" aria-live="polite"></p>
+  <div id="tray"></div>
+</section>
+<section id="win" class="screen">
+  <h1>DISTRICT RESTORED!</h1><canvas id="winArt" class="art" width="640" height="300"></canvas>
+  <p id="winText"></p><div class="row" id="winButtons"></div>
+</section>
+<section id="end" class="screen">
+  <h1>CITY RESTORED — YOU DID IT!</h1><div id="endArt"></div>
+  <p>3 of 3 districts restored ⚡</p><button id="againBtn" class="btn big">Play Again</button>
+</section>
+</main>
+<div id="modal" hidden><div class="card"></div></div>
+<canvas id="drag" hidden></canvas>
+<script src="js/gameState.js"></script><script src="js/pieces.js"></script><script src="js/board.js"></script>
+<script src="js/renderer.js"></script><script src="js/cityMap.js"></script><script src="js/gameLogic.js"></script>
+<script src="js/input.js"></script><script src="js/main.js"></script>
+</body></html>
